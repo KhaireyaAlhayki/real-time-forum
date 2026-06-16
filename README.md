@@ -58,7 +58,9 @@ Open `http://localhost:8080` in your browser.
 Common env vars:
 
 - `DB_DRIVER` (e.g. `postgres`)
-- `DB_DSN` (database DSN)
+- `DB_DSN` (database DSN). Example Postgres DSN:
+
+	`postgres://user:pass@localhost:5432/forumdb?sslmode=disable`
 - `PORT` (default `8080`)
 
 ## Layout
